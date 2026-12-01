@@ -10,3 +10,7 @@ Source: Grok Bot's own app icon, `Grok Bot.app/Contents/Resources/icon.icns` in 
   `b54a1d80b156d71b4578958e9c8b6a1ed6d0006b147f2aa3d0055ed1ce85a620`
 
 Taken 2026-11-13. Visual approval is required before release.
+
+## 2026-12-01: placed on the shared extension tile
+
+The icon above, its body masked to the squircle tile every extension's icon now shares, at 512 px. The source is still the app's 256 px picture.
